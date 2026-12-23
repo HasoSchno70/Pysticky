@@ -364,7 +364,7 @@ robuster machen.
 
 Erster öffentlicher Stand. Die folgende Liste ist eine grobe Zusammenfassung
 — die vollständige, laufend aktuelle Feature-Übersicht steht in der
-[README](README.md#features).
+[README](docs/handbuch.md#features).
 
 ### Hinzugefügt
 
