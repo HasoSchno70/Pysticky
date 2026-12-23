@@ -349,7 +349,7 @@ Diamond Painting mode, and import/export noticeably more robust.
 
 First public snapshot. The list below is a rough summary — the full,
 continuously updated feature overview is in the
-[README](README.en.md#features).
+[README](docs/handbuch.en.md#features).
 
 ### Added
 
