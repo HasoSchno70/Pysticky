@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vorlage des Beispielmusters: 120 x 90 Stiche, 10 Einheiten je Stich.
+     Eigene Zeichnung, gleiche Lizenz wie Glutfaden. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <!-- Abendhimmel in Baendern -->
+  <rect width="1200" height="900" fill="#2b2a5e"/>
+  <path d="M0,90 C200,60 380,120 620,90 S1000,60 1200,100 V900 H0Z" fill="#4b3480"/>
+  <path d="M0,190 C240,220 420,160 640,190 S1020,220 1200,180 V900 H0Z" fill="#7d3f8c"/>
+  <path d="M0,290 C200,260 460,320 700,290 S1040,260 1200,290 V900 H0Z" fill="#b84a82"/>
+  <path d="M0,380 C240,410 420,350 660,380 S1000,410 1200,370 V900 H0Z" fill="#e0606c"/>
+  <path d="M0,460 C220,430 480,490 720,460 S1040,430 1200,460 V900 H0Z" fill="#f28a52"/>
+  <path d="M0,530 C260,550 460,510 700,530 S1000,550 1200,520 V900 H0Z" fill="#fbb75a"/>
+  <!-- Sonne -->
+  <circle cx="880" cy="560" r="100" fill="#ffe9a3"/>
+  <!-- Berge und Huegel -->
+  <path d="M0,640 L110,540 L200,600 L310,500 L450,630 L560,570 L690,650 L820,600 L960,660 L1080,560 L1200,640 V900 H0Z" fill="#6a4a86"/>
+  <path d="M0,700 C180,620 360,640 560,700 S980,700 1200,640 V900 H0Z" fill="#3f6f6a"/>
+  <path d="M0,760 C260,700 520,790 760,740 S1080,700 1200,740 V900 H0Z" fill="#4f8a4f"/>
+  <path d="M0,830 C300,780 620,860 900,810 S1120,800 1200,810 V900 H0Z" fill="#2f5f3d"/>
+  <!-- Haus mit Licht im Fenster -->
+  <rect x="790" y="700" width="110" height="70" fill="#f3e3c3"/>
+  <path d="M770,700 L845,640 L920,700Z" fill="#9c3b34"/>
+  <rect x="810" y="720" width="30" height="30" fill="#ffd34d"/>
+  <rect x="860" y="720" width="20" height="50" fill="#6b4329"/>
+  <!-- Tannen -->
+  <g fill="#1d3f33">
+    <path d="M1040,640 L1090,720 H990Z"/><path d="M1040,690 L1100,790 H980Z"/><rect x="1030" y="790" width="20" height="30"/>
+    <path d="M1130,680 L1170,750 H1090Z"/><path d="M1130,720 L1180,810 H1080Z"/><rect x="1120" y="810" width="20" height="20"/>
+    <path d="M90,680 L130,750 H50Z"/><path d="M90,730 L140,820 H40Z"/><rect x="80" y="820" width="20" height="20"/>
+  </g>
+  <!-- grosser Ballon -->
+  <path d="M220,300 A210,210 0 0 1 640,300 C640,430 520,500 480,570 H380 C340,500 220,430 220,300Z" fill="#1f8a94"/>
+  <path d="M275,300 A155,210 0 0 1 585,300 C585,430 500,500 468,570 H392 C360,500 275,430 275,300Z" fill="#fff3d6"/>
+  <path d="M330,300 A100,210 0 0 1 530,300 C530,430 480,500 455,570 H405 C380,500 330,430 330,300Z" fill="#d8323c"/>
+  <path d="M385,300 A45,210 0 0 1 475,300 C475,430 455,500 442,570 H418 C405,500 385,430 385,300Z" fill="#ffc93c"/>
+  <path d="M360,120 A70,40 0 0 1 500,120Z" fill="#1f8a94"/>
+  <rect x="380" y="560" width="100" height="20" fill="#6b4329"/>
+  <rect x="390" y="630" width="80" height="60" fill="#a8703a"/>
+  <rect x="380" y="630" width="100" height="20" fill="#6b4329"/>
+  <!-- kleiner Ballon -->
+  <path d="M900,190 A80,80 0 0 1 1060,190 C1060,240 1010,265 1000,290 H960 C950,265 900,240 900,190Z" fill="#fff3d6"/>
+  <path d="M930,190 A50,80 0 0 1 1030,190 C1030,240 1000,265 990,290 H970 C960,265 930,240 930,190Z" fill="#1f8a94"/>
+  <path d="M960,190 A20,80 0 0 1 1000,190 V290 H960Z" fill="#fff3d6"/>
+  <rect x="960" y="310" width="40" height="30" fill="#6b4329"/>
+</svg>
